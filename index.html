@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piedra Papel Tijera</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main>
+        <section class="datosJuego">
+            <form>
+                <div class="nombrej1">
+                    <label for="j1">Nombre del jugador:</label>
+                    <input type="text" id="j1">
+                </div>
+                <div class="rondas">
+                    <label for="rondas">Número de rondas:</label>
+                    <input type="text" id="rondas">
+                </div>
+                <button type="" id="btnComenzar" class="bntIniciar">
+                    Iniciar Juego
+                </button>
+            </form>
+        </section>
+        <section class="contenedor">
+            <div class="panel">
+            <div class="jugador">
+                <p>Jugador: <span id="nj1"></span></p>
+                <p>Puntaje: <span id="puntaje1">0</span></p>
+                </div>
+                <div class="opciones">
+                    <img id="imgPiedraJ" src="imagenes/tijera.jpg" alt="Piedra">
+                    <img id="imgPapelJ" src="imagenes/images.png" alt="Papel">
+                    <img id="imgTijeraJ" src="imagenes/paper.jpeg" alt="Tijera">
+                </div>
+                <div class="opciones">
+                    <button class="btn" id="piedra" disabled>Piedra</button>
+                    <button class="btn" id="papel" disabled>Papel</button>
+                    <button class="btn" id="tijera" disabled>Tijera</button>
+                </div>
+                <p>Elegiste: <span id="eleccionJ"></span></p>
+
+                </div>
+                <div class="panel">
+                <div class="jugador">
+                    <p>jugador pc</p>
+                    <p>Puntaje: <span id="puntaje2">0</span></p>
+                </div>
+                <div class="opciones">
+                    <img id="imgPiedraPC" src="imagenes/tijera.jpg" alt="Piedra">
+                    <img id="imgPapelPC" src="imagenes/images.png" alt="Papel">
+                    <img id="imgTijeraPC" src="imagenes/paper.jpeg" alt="Tijera">
+                </div>
+                <p>Elección: <span id="eleccionPC"></span></p>
+                </div>
+        </section>
+    </main>
+    <script src="js/app.js"></script>
+</body>
+</html>
